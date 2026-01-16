@@ -12,7 +12,7 @@ const skillCategories = [
   {
     icon: Database,
     title: "Databases",
-    skills: ["MySQL", "SQL", "DBMS", "Django"],
+    skills: ["MySQL", "SQL", "DBMS"],
   },
   {
     icon: BarChart3,
